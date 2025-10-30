@@ -1,0 +1,14 @@
+D:\Test\StopWacth\StopWacth\bin\Debug\net8.0\StopWacth.exe
+D:\Test\StopWacth\StopWacth\bin\Debug\net8.0\StopWacth.deps.json
+D:\Test\StopWacth\StopWacth\bin\Debug\net8.0\StopWacth.runtimeconfig.json
+D:\Test\StopWacth\StopWacth\bin\Debug\net8.0\StopWacth.dll
+D:\Test\StopWacth\StopWacth\bin\Debug\net8.0\StopWacth.pdb
+D:\Test\StopWacth\StopWacth\obj\Debug\net8.0\StopWacth.GeneratedMSBuildEditorConfig.editorconfig
+D:\Test\StopWacth\StopWacth\obj\Debug\net8.0\StopWacth.AssemblyInfoInputs.cache
+D:\Test\StopWacth\StopWacth\obj\Debug\net8.0\StopWacth.AssemblyInfo.cs
+D:\Test\StopWacth\StopWacth\obj\Debug\net8.0\StopWacth.csproj.CoreCompileInputs.cache
+D:\Test\StopWacth\StopWacth\obj\Debug\net8.0\StopWacth.dll
+D:\Test\StopWacth\StopWacth\obj\Debug\net8.0\refint\StopWacth.dll
+D:\Test\StopWacth\StopWacth\obj\Debug\net8.0\StopWacth.pdb
+D:\Test\StopWacth\StopWacth\obj\Debug\net8.0\StopWacth.genruntimeconfig.cache
+D:\Test\StopWacth\StopWacth\obj\Debug\net8.0\ref\StopWacth.dll
